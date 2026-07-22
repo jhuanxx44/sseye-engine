@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "artifact_version": "12.2.3",
+  "artifacts": [
+    {
+      "platform": "macos",
+      "architecture": "arm64",
+      "filename": "mitmproxy-12.2.3-macos-arm64.tar.gz",
+      "url": "https://downloads.mitmproxy.org/12.2.3/mitmproxy-12.2.3-macos-arm64.tar.gz",
+      "sha256": "0a09ee3b82569e8985aff8186e4792618b8e5d0c766098db093d09a87d4b013a",
+      "verification_status": "verified-research-2026-07-22"
+    },
+    {
+      "platform": "macos",
+      "architecture": "x86_64",
+      "filename": "mitmproxy-12.2.3-macos-x86_64.tar.gz",
+      "url": "https://downloads.mitmproxy.org/12.2.3/mitmproxy-12.2.3-macos-x86_64.tar.gz",
+      "sha256": null,
+      "verification_status": "unknown",
+      "blocking_reason": "尚无可信 SHA-256 证据；在独立核验并更新 manifest 前不得用于构建或发布。"
+    }
+  ]
+}

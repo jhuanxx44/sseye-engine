@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "0.112.5",
+    "openai": "6.48.0",
+    "undici": "7.28.0"
+  }
+}
