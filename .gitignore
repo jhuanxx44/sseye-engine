@@ -1,0 +1,37 @@
+# Research/tool caches
+.firecrawl/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS/Xcode
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.vscode/
+
+# Local builds and release artifacts
+.build/
+build/
+dist/
+*.app
+*.dmg
+*.pkg
+
+# Captures, databases, logs, certificates, and secrets
+*.db
+*.db-*
+*.sqlite*
+*.har
+*.log
+*.pem
+*.cer
+*.crt
+*.key
+*.p12
+*.env
+.env.*
+captures/
+local/
+scripts/**/results/
