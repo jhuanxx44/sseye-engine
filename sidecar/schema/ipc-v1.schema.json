@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sseye.local/schema/ipc-v1.schema.json",
+  "title": "SSEye local IPC v1 message",
+  "type": "object",
+  "required": ["schema_version", "type"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "type": {
+      "type": "string",
+      "$comment": "Known v1 values: hello, ready, error, shutdown, request_start, request_body, response_headers, response_body_chunk, observation_error, flow_error, flow_end. Receivers warn and preserve unknown values."
+    },
+    "flow_id": { "type": "string" },
+    "nonce": { "type": "string", "minLength": 1 },
+    "sequence": { "type": "integer", "minimum": 1 },
+    "monotonic_ns": { "type": "integer", "minimum": 0 },
+    "dropped_since_last": { "type": "integer", "minimum": 1 },
+    "dropped_total": { "type": "integer", "minimum": 1 },
+    "payload_utf8": { "type": "string" },
+    "payload_base64": { "type": "string" },
+    "payload_encoding": { "const": "base64" },
+    "byte_count": { "type": "integer", "minimum": 0 },
+    "truncated": { "type": "boolean" }
+  },
+  "additionalProperties": true
+}
