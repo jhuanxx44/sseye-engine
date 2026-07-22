@@ -1,0 +1,22 @@
+data: {"type":"response.created","sequence_number":0,"response":{"id":"resp_synthetic","status":"in_progress","model":"gpt-5-mini-test"}}
+
+data: {"type":"response.output_item.added","sequence_number":1,"output_index":0,"item":{"id":"msg_synthetic","type":"message","role":"assistant","status":"in_progress","content":[]}}
+
+data: {"type":"response.content_part.added","sequence_number":2,"item_id":"msg_synthetic","output_index":0,"content_index":0,"part":{"type":"output_text","text":"","annotations":[]}}
+
+data: {"type":"response.output_text.delta","sequence_number":3,"item_id":"msg_synthetic","output_index":0,"content_index":0,"delta":"Checking "}
+
+data: {"type":"response.output_text.delta","sequence_number":4,"item_id":"msg_synthetic","output_index":0,"content_index":0,"delta":"weather."}
+
+data: {"type":"response.output_item.done","sequence_number":5,"output_index":0,"item":{"id":"msg_synthetic","type":"message","role":"assistant","status":"completed","content":[{"type":"output_text","text":"Checking weather.","annotations":[]}]}}
+
+data: {"type":"response.output_item.added","sequence_number":6,"output_index":1,"item":{"id":"call_synthetic","type":"function_call","call_id":"call_synthetic","name":"get_weather","arguments":"","status":"in_progress"}}
+
+data: {"type":"response.function_call_arguments.delta","sequence_number":7,"item_id":"call_synthetic","output_index":1,"delta":"{\"city\":"}
+
+data: {"type":"response.function_call_arguments.delta","sequence_number":8,"item_id":"call_synthetic","output_index":1,"delta":"\"Testville\"}"}
+
+data: {"type":"response.output_item.done","sequence_number":9,"output_index":1,"item":{"id":"call_synthetic","type":"function_call","call_id":"call_synthetic","name":"get_weather","arguments":"{\"city\":\"Testville\"}","status":"completed"}}
+
+data: {"type":"response.completed","sequence_number":10,"response":{"id":"resp_synthetic","status":"completed","usage":{"input_tokens":20,"input_tokens_details":{"cached_tokens":8},"output_tokens":7,"output_tokens_details":{"reasoning_tokens":2},"total_tokens":27}}}
+

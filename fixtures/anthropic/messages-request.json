@@ -1,0 +1,22 @@
+{
+  "model": "claude-sonnet-test",
+  "system": [
+    {"type": "text", "text": "You are a synthetic test assistant."}
+  ],
+  "messages": [
+    {"role": "user", "content": "What is the weather?"},
+    {"role": "assistant", "content": [{"type": "text", "text": "I will check."}]}
+  ],
+  "tools": [
+    {
+      "name": "get_weather",
+      "description": "Return synthetic weather.",
+      "input_schema": {
+        "type": "object",
+        "properties": {"city": {"type": "string"}},
+        "required": ["city"]
+      }
+    }
+  ],
+  "stream": true
+}

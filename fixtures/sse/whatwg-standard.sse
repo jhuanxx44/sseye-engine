@@ -1,0 +1,11 @@
+﻿: initial heartbeat
+event: update
+data: first line
+data: second 行
+id: evt-42
+retry: 1500
+
+: keepalive
+
+data
+

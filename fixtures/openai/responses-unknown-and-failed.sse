@@ -1,0 +1,4 @@
+data: {"type":"response.future_event","sequence_number":11,"payload":{"safe":"preserved"},"authorization":"Bearer sk-test-redacted"}
+
+data: {"type":"response.failed","sequence_number":12,"response":{"id":"resp_failed","status":"failed","error":{"code":"synthetic_error","message":"Synthetic provider failure"}}}
+

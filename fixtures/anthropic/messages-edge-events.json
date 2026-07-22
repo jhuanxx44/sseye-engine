@@ -1,0 +1,7 @@
+[
+  {"id":"e0","chunk":30,"event":"content_block_start","data":{"type":"content_block_start","index":2,"content_block":{"type":"tool_use","id":"toolu_bad","name":"unsafe_echo","input":{}}}},
+  {"id":"e1","chunk":31,"event":"content_block_delta","data":{"type":"content_block_delta","index":2,"delta":{"type":"input_json_delta","partial_json":"{\"token\":\"sk-test-redacted\""}}},
+  {"id":"e2","chunk":32,"event":"content_block_stop","data":{"type":"content_block_stop","index":2}},
+  {"id":"e3","chunk":33,"event":"future_event","data":{"type":"future_event","new_field":"safe-redacted-value"}},
+  {"id":"e4","chunk":34,"event":"error","data":{"type":"error","error":{"type":"overloaded_error","message":"Synthetic overload"}}}
+]

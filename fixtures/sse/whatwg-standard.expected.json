@@ -1,0 +1,12 @@
+[
+  {
+    "event": "update",
+    "data": "first line\nsecond 行",
+    "last_event_id": "evt-42"
+  },
+  {
+    "event": "message",
+    "data": "",
+    "last_event_id": "evt-42"
+  }
+]

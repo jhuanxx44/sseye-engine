@@ -1,0 +1,25 @@
+{
+  "model": "gpt-5-mini-test",
+  "instructions": "Answer with synthetic data only.",
+  "input": [
+    {
+      "role": "user",
+      "content": [
+        {"type": "input_text", "text": "What is the weather in Testville?"}
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "name": "get_weather",
+      "description": "Return synthetic weather",
+      "parameters": {
+        "type": "object",
+        "properties": {"city": {"type": "string"}},
+        "required": ["city"]
+      }
+    }
+  ],
+  "stream": true
+}
